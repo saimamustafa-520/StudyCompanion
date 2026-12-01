@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><title>StudyCompanion</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "surface": "#f8f9ff",
+        "primary-container": "#24346e",
+        "on-error-container": "#93000a",
+        "surface-bright": "#f8f9ff",
+        "on-primary-fixed": "#011551",
+        "inverse-surface": "#213145",
+        "surface-container-high": "#dce9ff",
+        "secondary": "#006a61",
+        "on-secondary-fixed-variant": "#005049",
+        "surface-container-low": "#eff4ff",
+        "tertiary": "#002919",
+        "surface-container-lowest": "#ffffff",
+        "on-surface": "#0b1c30",
+        "inverse-on-surface": "#eaf1ff",
+        "on-primary-container": "#8f9ee0",
+        "on-tertiary": "#ffffff",
+        "primary": "#0a1d58",
+        "primary-fixed": "#dce1ff",
+        "on-secondary": "#ffffff",
+        "surface-container": "#e5eeff",
+        "surface-container-highest": "#d3e4fe",
+        "tertiary-fixed-dim": "#4edea3",
+        "on-secondary-fixed": "#00201d",
+        "on-surface-variant": "#454650",
+        "on-error": "#ffffff",
+        "outline-variant": "#c6c5d1",
+        "on-background": "#0b1c30",
+        "outline": "#757681",
+        "tertiary-fixed": "#6ffbbe",
+        "on-tertiary-fixed-variant": "#005236",
+        "on-tertiary-fixed": "#002113",
+        "error-container": "#ffdad6",
+        "secondary-fixed": "#89f5e7",
+        "on-primary-fixed-variant": "#34437e",
+        "surface-dim": "#cbdbf5",
+        "background": "#f8f9ff",
+        "surface-tint": "#4c5b97",
+        "on-primary": "#ffffff",
+        "secondary-fixed-dim": "#6bd8cb",
+        "tertiary-container": "#00412a",
+        "on-tertiary-container": "#0bb880",
+        "secondary-container": "#86f2e4",
+        "error": "#ba1a1a",
+        "inverse-primary": "#b7c4ff",
+        "surface-variant": "#d3e4fe",
+        "on-secondary-container": "#006f66",
+        "primary-fixed-dim": "#b7c4ff"
+      },
+      "borderRadius": {
+        "DEFAULT": "0.25rem",
+        "lg": "0.5rem",
+        "xl": "0.75rem",
+        "full": "9999px"
+      },
+      "spacing": {
+        "space-sm": "0.5rem",
+        "space-lg": "1.5rem",
+        "space-xs": "0.25rem",
+        "gutter-mobile": "1rem",
+        "gutter": "1.5rem",
+        "space-md": "1rem",
+        "space-xl": "2rem",
+        "margin-mobile": "1rem",
+        "margin": "2rem"
+      },
+      "fontFamily": {
+        "headline-xl": ["Plus Jakarta Sans"],
+        "headline-md": ["Plus Jakarta Sans"],
+        "body-lg": ["Plus Jakarta Sans"],
+        "label-md": ["Plus Jakarta Sans"],
+        "headline-sm": ["Plus Jakarta Sans"],
+        "label-sm": ["Plus Jakarta Sans"],
+        "headline-xl-mobile": ["Plus Jakarta Sans"],
+        "display-lg-mobile": ["Plus Jakarta Sans"],
+        "body-sm": ["Plus Jakarta Sans"],
+        "label-lg": ["Plus Jakarta Sans"],
+        "display-lg": ["Plus Jakarta Sans"],
+        "body-md": ["Plus Jakarta Sans"]
+      },
+      "fontSize": {
+        "headline-xl": ["2rem", {"lineHeight": "2.5rem", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+        "headline-md": ["1.375rem", {"lineHeight": "1.875rem", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+        "body-lg": ["1.125rem", {"lineHeight": "1.75rem", "fontWeight": "400"}],
+        "label-md": ["0.875rem", {"lineHeight": "1.25rem", "letterSpacing": "0.01em", "fontWeight": "600"}],
+        "headline-sm": ["1.125rem", {"lineHeight": "1.625rem", "fontWeight": "600"}],
+        "label-sm": ["0.8125rem", {"lineHeight": "1.125rem", "letterSpacing": "0.02em", "fontWeight": "500"}],
+        "headline-xl-mobile": ["1.75rem", {"lineHeight": "2.25rem", "letterSpacing": "-0.015em", "fontWeight": "600"}],
+        "display-lg-mobile": ["2.25rem", {"lineHeight": "2.75rem", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+        "body-sm": ["0.875rem", {"lineHeight": "1.375rem", "fontWeight": "400"}],
+        "label-lg": ["1rem", {"lineHeight": "1.5rem", "fontWeight": "600"}],
+        "display-lg": ["3rem", {"lineHeight": "3.5rem", "letterSpacing": "-0.025em", "fontWeight": "700"}],
+        "body-md": ["1rem", {"lineHeight": "1.625rem", "fontWeight": "400"}]
+      }
+    }
+  }
+}</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen antialiased selection:bg-secondary-container selection:text-on-secondary-container"><header class="fixed top-0 inset-x-0 z-50 bg-surface/90 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-28 px-margin-mobile flex flex-col justify-center gap-space-xs"><div class="flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="StudyCompanion Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrCac4Xe7k67eTPEJZ7Ht6VbARtjIEUAPl7FH-XRsDn7K8s84p36DTzEv7fUMMmbM1digbrpgOOyTjl6KhlKLC8Qr94-jBw-YPrvCgEJDsFTSAsfbWjYK_tpYCVWiHKPFlLXiIgLxdJeSwfT68DSSPIvpn2TYUF-f15Hmly2P2M6eHRCC054CFsNbBCL91GUEzWE6pdCOgcDg_WPkcEpWY0NHDAe_56b0B1QKAFIulHKcw"/><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-primary font-bold tracking-tight truncate">StudyCompanion</span><span class="px-2 py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold truncate hidden xs:inline-block">CS304</span></div><span class="font-label-sm text-label-sm text-on-surface-variant truncate font-medium">Home</span></div></div><div class="flex items-center gap-space-sm flex-shrink-0"><span class="px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold tracking-wide truncate max-w-[140px] xs:max-w-none">Software Engineering (CS304)</span><a class="w-11 h-11 flex items-center justify-center rounded-full hover:ring-2 hover:ring-secondary transition-all focus:outline-none focus:ring-2 focus:ring-secondary" data-path="user-profile" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_-qywG5gPcHA9jeyQEGpq_MbjyqjJ5Em7E0Z_0a6fQK1kjuJw_HgqBESGKYO3HrDlMAMaVvWcv47apfrQLOzgIdJa74Wfa3uTyT8QjzfEajnSaVf23MfQ27XswmCZm-LjCnrN4XZeCxGj0LHtK-HqGtmqiGJWrLuJ47DsG6bXGkQ4EzcmNZgcVlO1wyZYUGGV6IgzLYmH_JvFBV98IVXBQkrmtF-r5udJOmaJ_WKp"/></a></div></div><div class="flex items-center gap-space-xs px-2.5 py-1 rounded-lg bg-surface-container-low text-secondary"><span aria-hidden="true" class="material-symbols-outlined text-[16px] flex-shrink-0">verified</span><p class="font-label-sm text-label-sm text-on-surface-variant font-medium truncate">Grounded strictly in Prof. Reynolds' course material</p></div></div></header><main class="flex flex-col relative w-full px-margin-mobile pt-28 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full pb-6 space-y-4">
+<!-- Document Breadcrumb & Inspector Header Bar -->
+<div class="flex items-center justify-between bg-surface-container-lowest p-3 rounded-xl shadow-sm">
+<div class="flex items-center space-x-3 min-w-0">
+<a aria-label="Return to chat" class="w-11 h-11 flex items-center justify-center rounded-lg bg-surface-container hover:bg-surface-container-high text-primary transition-colors focus:outline-none" data-path="chat" href="#">
+<span class="material-symbols-outlined text-[22px]">arrow_back</span>
+</a>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center space-x-1.5">
+<span class="material-symbols-outlined text-secondary text-[16px]">description</span>
+<h1 class="font-headline-sm text-headline-sm text-on-surface truncate font-bold">Lecture 7 – Testing</h1>
+</div>
+<div class="flex items-center space-x-2 mt-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Prof. Reynolds</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Slide 14 of 38</span>
+</div>
+</div>
+</div>
+<div class="flex items-center space-x-1.5">
+<button aria-label="Zoom in slide view" class="w-11 h-11 flex items-center justify-center rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-colors" id="btn-zoom-in" type="button">
+<span class="material-symbols-outlined text-[20px]">zoom_in</span>
+</button>
+<button aria-label="Open original PDF in full reader" class="w-11 h-11 flex items-center justify-center rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">open_in_new</span>
+</button>
+</div>
+</div>
+<!-- Slide Canvas Viewport with Subtle Page Stepper -->
+<div class="flex flex-col bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<!-- Slide Canvas Toolbar -->
+<div class="flex items-center justify-between px-3 py-2 bg-surface-container-low">
+<div class="flex items-center space-x-1">
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">auto_awesome</span> Cited Reference
+        </span>
+</div>
+<div class="flex items-center space-x-2">
+<button aria-label="Previous slide" class="w-8 h-8 flex items-center justify-center rounded bg-surface-container-lowest text-on-surface-variant hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">14 / 38</span>
+<button aria-label="Next slide" class="w-8 h-8 flex items-center justify-center rounded bg-surface-container-lowest text-on-surface-variant hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Authentic University Slide Frame -->
+<div class="p-4 sm:p-5 bg-surface-bright flex flex-col justify-between transition-transform duration-200 origin-top" id="slide-viewport">
+<!-- Slide Top Banner -->
+<div class="border-b-2 border-primary pb-3 mb-3">
+<div class="flex justify-between items-start gap-2">
+<div>
+<p class="font-label-sm text-label-sm text-secondary font-semibold uppercase tracking-wider">CS304: Software Engineering • Unit 4</p>
+<h2 class="font-headline-md text-headline-md text-primary font-bold mt-0.5">Software Verification &amp; Validation</h2>
+</div>
+<span class="px-2 py-1 rounded bg-surface-container-high text-primary font-label-sm text-label-sm font-bold flex-shrink-0">Slide 14</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Topic: Black-Box vs White-Box Testing - Overview &amp; Boundary Conditions</p>
+</div>
+<!-- Slide Main Content Elements -->
+<div class="flex flex-col space-y-3.5 my-2">
+<!-- Bullet 1: Foundational distinction -->
+<div class="flex items-start space-x-2">
+<span class="text-primary mt-1 text-[8px]">•</span>
+<div class="flex-1">
+<span class="font-label-md text-label-md text-on-surface font-bold">Primary Architectural Perspectives:</span>
+<!-- Highlighted Quoted Excerpt -->
+<div class="relative mt-2 p-3 rounded-lg bg-secondary-container/35 shadow-sm">
+<div class="flex items-center justify-between mb-1.5">
+<span class="px-2 py-0.5 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">format_quote</span>
+                  Answer Citation Source
+                </span>
+<span class="font-label-sm text-label-sm text-on-secondary-container font-medium">Lines 6–9</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-semibold leading-relaxed">
+<mark class="bg-secondary-container text-on-secondary-container px-1 py-0.5 rounded">Black-box testing analyzes system functionality without inspecting internal code logic or structure</mark>, whereas <mark class="bg-secondary-container text-on-secondary-container px-1 py-0.5 rounded">white-box testing tests internal structures, code logic, control flow paths, and branch conditions.</mark>
+</p>
+</div>
+</div>
+</div>
+<!-- Visual Contrast Mini-Schema inside Slide -->
+<div class="grid grid-cols-2 gap-2 mt-1">
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col">
+<div class="flex items-center space-x-1.5 text-secondary">
+<span class="material-symbols-outlined text-[16px]">visibility_off</span>
+<span class="font-label-sm text-label-sm font-bold">Black-Box (Spec-Based)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-snug">Focuses on inputs, outputs, equivalence classes, and edge thresholds.</p>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-high flex flex-col">
+<div class="flex items-center space-x-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">code</span>
+<span class="font-label-sm text-label-sm font-bold">White-Box (Logic-Based)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-snug">Focuses on path coverage, cyclomatic complexity, and branch predicates.</p>
+</div>
+</div>
+<!-- Bullet 2: Contextual points -->
+<div class="flex items-start space-x-2">
+<span class="text-primary mt-1 text-[8px]">•</span>
+<p class="font-body-sm text-body-sm text-on-surface">
+<span class="font-label-md text-label-md font-semibold">Test Basis &amp; Verification Objective:</span> Requirement specifications guide functional test cases, while implementation AST &amp; control flow graphs determine coverage criteria.
+          </p>
+</div>
+<!-- Bullet 3: Next section preview -->
+<div class="flex items-start space-x-2">
+<span class="text-primary mt-1 text-[8px]">•</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Equivalence Partitioning &amp; BVA:</span> Systematic reduction of input space into validated representative domains.
+          </p>
+</div>
+</div>
+<!-- Slide Footer Bar -->
+<div class="flex justify-between items-center pt-3 mt-3 border-t border-surface-container-highest text-on-surface-variant">
+<span class="font-label-sm text-label-sm">CS304 Software Engineering © Prof. Reynolds</span>
+<span class="font-label-sm text-label-sm">Stanford Dept. of Computer Science</span>
+</div>
+</div>
+</div>
+<!-- Grounding Verification & Context Card -->
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col space-y-3">
+<!-- AI Provenance Pill -->
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-1.5">
+<span class="flex items-center justify-center w-5 h-5 rounded-full bg-secondary-container text-on-secondary-container">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Grounding Match: 99% Exact Match</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold">High Confidence</span>
+</div>
+<!-- Active Query Reference -->
+<div class="p-3 rounded-lg bg-surface-container-low flex flex-col space-y-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Referenced by Query:</span>
+<p class="font-body-sm text-body-sm text-on-surface font-semibold">
+        "What is the difference between black-box and white-box testing?"
+      </p>
+</div>
+<!-- Multi-modal Provenance Shortcuts -->
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button aria-label="Listen to lecture audio clip at 24:15" class="min-h-[44px] px-3 py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-primary flex items-center justify-center space-x-2 transition-colors focus:outline-none" type="button">
+<span class="material-symbols-outlined text-[18px]">graphic_eq</span>
+<span class="font-label-sm text-label-sm font-semibold">Audio at 24:15</span>
+</button>
+<button aria-controls="speaker-notes-panel" aria-expanded="false" class="min-h-[44px] px-3 py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-primary flex items-center justify-center space-x-2 transition-colors focus:outline-none" id="toggle-notes-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">record_voice_over</span>
+<span class="font-label-sm text-label-sm font-semibold">Prof. Notes</span>
+</button>
+</div>
+<!-- Collapsible Speaker Notes Panel -->
+<div class="hidden p-3 rounded-lg bg-surface-bright flex flex-col space-y-1.5 transition-all" id="speaker-notes-panel">
+<div class="flex items-center space-x-1.5 text-secondary">
+<span class="material-symbols-outlined text-[16px]">notes</span>
+<span class="font-label-sm text-label-sm font-bold">Prof. Reynolds' Lecture Transcript Note:</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+        "Pay strict attention here for Exam 2: Remember that white-box testing does not mean you have a bug-free specification. If a requirement was omitted in design, code inspection will never discover it. That's why black-box functional validation remains essential alongside line coverage."
+      </p>
+</div>
+</div>
+<!-- Document Meta & Related Sections -->
+<div class="p-3.5 rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="flex items-center space-x-3">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined text-[20px]">menu_book</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Sommerville Ch. 8 • Testing</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Aligned syllabus textbook reading</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">chevron_right</span>
+</div>
+<!-- Bottom Fixed/Sticky Action Controls -->
+<div class="flex flex-col space-y-2 pt-2">
+<!-- Primary Return CTA -->
+<a class="w-full min-h-[44px] px-4 py-3 rounded-xl bg-primary text-on-primary flex items-center justify-center space-x-2 font-label-lg text-label-lg font-semibold hover:bg-primary-container transition-all active:scale-[0.99] shadow-sm" data-path="chat" href="#">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Back to Answer</span>
+</a>
+<!-- Secondary Flag Action -->
+<button class="w-full min-h-[44px] px-4 py-2.5 rounded-xl bg-surface-container-low text-on-surface-variant hover:bg-error-container hover:text-on-error-container flex items-center justify-center space-x-2 font-label-md text-label-md font-semibold transition-colors" id="flag-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">flag</span>
+<span>Flag Citation as Irrelevant or Inaccurate</span>
+</button>
+</div>
+<!-- Flag Confirmation Toast Notification -->
+<div class="hidden fixed bottom-20 left-4 right-4 z-50 p-4 rounded-xl bg-inverse-surface text-inverse-on-surface shadow-xl flex items-center justify-between" id="flag-toast">
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px]">check_circle</span>
+<span class="font-body-sm text-body-sm font-medium">Feedback logged. Citation submitted for course review.</span>
+</div>
+<button class="p-1 text-inverse-on-surface/80 hover:text-inverse-on-surface" id="close-toast" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<script>
+  // Simple interaction for speaker notes toggle
+  const notesBtn = document.getElementById('toggle-notes-btn');
+  const notesPanel = document.getElementById('speaker-notes-panel');
+  if (notesBtn && notesPanel) {
+    notesBtn.addEventListener('click', () => {
+      const isExpanded = notesBtn.getAttribute('aria-expanded') === 'true';
+      notesBtn.setAttribute('aria-expanded', !isExpanded);
+      notesPanel.classList.toggle('hidden');
+    });
+  }
+
+  // Zoom slider simulation
+  const zoomBtn = document.getElementById('btn-zoom-in');
+  const slideViewport = document.getElementById('slide-viewport');
+  let isZoomed = false;
+  if (zoomBtn && slideViewport) {
+    zoomBtn.addEventListener('click', () => {
+      isZoomed = !isZoomed;
+      if (isZoomed) {
+        slideViewport.style.transform = 'scale(1.04)';
+        zoomBtn.querySelector('.material-symbols-outlined').textContent = 'zoom_out';
+      } else {
+        slideViewport.style.transform = 'scale(1)';
+        zoomBtn.querySelector('.material-symbols-outlined').textContent = 'zoom_in';
+      }
+    });
+  }
+
+  // Citation discrepancy report interaction
+  const flagBtn = document.getElementById('flag-btn');
+  const flagToast = document.getElementById('flag-toast');
+  const closeToast = document.getElementById('close-toast');
+  if (flagBtn && flagToast) {
+    flagBtn.addEventListener('click', () => {
+      flagToast.classList.remove('hidden');
+      setTimeout(() => {
+        flagToast.classList.add('hidden');
+      }, 4000);
+    });
+  }
+  if (closeToast && flagToast) {
+    closeToast.addEventListener('click', () => {
+      flagToast.classList.add('hidden');
+    });
+  }
+</script></main><nav aria-label="Bottom Navigation" class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-1px_8px_rgba(0,0,0,0.04)]" data-active-classes="text-primary font-semibold"><div class="flex justify-between items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[48px] min-h-[48px] flex-1 text-on-surface-variant hover:text-primary transition-colors focus:outline-none focus:text-primary" data-path="home" href="#"><span aria-hidden="true" class="material-symbols-outlined text-[24px] mb-0.5">home</span><span class="font-label-sm text-label-sm">Home</span></a><a class="flex flex-col items-center justify-center min-w-[48px] min-h-[48px] flex-1 text-on-surface-variant hover:text-primary transition-colors focus:outline-none focus:text-primary" data-path="chat" href="#"><span aria-hidden="true" class="material-symbols-outlined text-[24px] mb-0.5">chat</span><span class="font-label-sm text-label-sm">Chat</span></a><a class="flex flex-col items-center justify-center min-w-[48px] min-h-[48px] flex-1 text-on-surface-variant hover:text-primary transition-colors focus:outline-none focus:text-primary" data-path="quiz" href="#"><span aria-hidden="true" class="material-symbols-outlined text-[24px] mb-0.5">lightbulb</span><span class="font-label-sm text-label-sm">Quiz</span></a><a class="flex flex-col items-center justify-center min-w-[48px] min-h-[48px] flex-1 text-on-surface-variant hover:text-primary transition-colors focus:outline-none focus:text-primary" data-path="plan" href="#"><span aria-hidden="true" class="material-symbols-outlined text-[24px] mb-0.5">calendar_today</span><span class="font-label-sm text-label-sm">Plan</span></a><a class="flex flex-col items-center justify-center min-w-[48px] min-h-[48px] flex-1 text-on-surface-variant hover:text-primary transition-colors focus:outline-none focus:text-primary" data-path="progress" href="#"><span aria-hidden="true" class="material-symbols-outlined text-[24px] mb-0.5">trending_up</span><span class="font-label-sm text-label-sm">Progress</span></a></div></nav></body></html>

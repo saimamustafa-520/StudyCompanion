@@ -1,0 +1,6 @@
+{
+  "name": "StudyCompanion",
+  "description": "Course-grounded AI study companion built strictly around your professor's lectures, slides, and past exams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
